@@ -1,28 +1,19 @@
-# One Word Monday
+[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/SARIP-afk/u-aldy998-one-word-monday-5ee29a92-entry/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/SARIP-afk/u-aldy998-one-word-monday-5ee29a92-entry/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
-Entry for the Make.fun bounty `u-aldy998-one-word-monday-5ee29a92`.
+# One Word Monday — "Reboot"
 
-The program writes one word to `/output/entry.txt`:
+Entry for the Make.fun bounty `u-aldy998-one-word-monday-5ee29a92`. The program writes the single word "Reboot" to `/output/entry.txt` — Monday is the week restarting after the weekend, a fresh start rather than a punishment.
 
-**Reboot**
-
-Monday is the week restarting — the power button after the weekend.
-One word, instantly recognisable, fresh rather than the obvious
-coffee/alarm/ugh, and with a little wit: a reboot is a fresh start,
-not a punishment.
-
-Candidates weighed and rejected: Again (obvious, flat), Snooze
-(alarm cliche), Respawn (witty but niche and cold), Unpause
-(clever but needs a beat to land).
-
-Run it exactly as the server does:
+## Run it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=out python3 main.py
-cat out/entry.txt
 ```
 
-`main.py` is pure Python stdlib. It reads `MAKEFUN_OUTPUT_DIR`,
-validates the word against the gate (1–16 chars, not only
-whitespace), and writes exactly `Reboot` (6 chars, no trailing
-newline) to `entry.txt`.
+`main.py` is pure Python stdlib and writes exactly `Reboot` (6 chars, no trailing newline) to `entry.txt`.
+
+---
+
+Built for [make.fun bounty u-aldy998-one-word-monday-5ee29a92](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92) on [make.fun](https://make.fun/).
